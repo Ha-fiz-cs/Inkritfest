@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vercel/
+tmp/
+test-results/
+playwright-report/
+*.local
+
+# Keep environment files and local credentials out of Git at every depth.
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc

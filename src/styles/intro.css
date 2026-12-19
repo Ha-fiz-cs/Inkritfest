@@ -1,0 +1,186 @@
+.intro .sound {
+  animation: arrive 0.4s 0.6s both;
+}
+.intro .gateway,
+.intro .fade-in,
+.intro .brand,
+.intro .nav-actions > a,
+.intro .burger,
+.intro nav {
+  animation: arrive 0.62s 3.14s both;
+}
+.intro .gateway {
+  animation-name: emerge;
+}
+.intro .hero h1 {
+  animation: approach 3.8s ease-in-out both;
+}
+.intro .wordmark {
+  animation: metal 3.35s both;
+}
+.intro .wordmark img {
+  animation: edition 3.28s both;
+}
+.intro .wordmark i {
+  animation: glint 1.24s 1.42s both;
+}
+.intro .doomsday {
+  animation: arrive 0.55s 2.58s both;
+}
+.intro .mist {
+  opacity: 0;
+}
+.intro .hero:before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -2;
+  animation: charge 3.55s both;
+  inset: 8% 4%;
+  background: radial-gradient(ellipse, #35ff5640, transparent 66%);
+}
+.intro .hero .dust {
+  animation: scatter 3.7s both;
+}
+.intro .hero h1:before {
+  content: "";
+  position: absolute;
+  inset: 42% -40% auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #52f87a,
+    white,
+    #52f87a,
+    transparent
+  );
+  filter: drop-shadow(0 0 6px #31ff57);
+  animation: beam 1.25s 0.57s both;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 9px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes emerge {
+  from {
+    opacity: 0;
+    scale: 1.065;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes approach {
+  0%,
+  15% {
+    transform: translateY(10%) scale(0.68);
+  }
+  42% {
+    transform: translateY(10%) scale(0.86);
+  }
+  51%,
+  85% {
+    transform: translateY(10%) scale(1.06);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes metal {
+  0%,
+  18% {
+    filter: brightness(0);
+    opacity: 0;
+  }
+  36% {
+    filter: brightness(0.15) drop-shadow(0 0 6px #5bff6288);
+    opacity: 1;
+  }
+  49%,
+  82% {
+    filter: brightness(1.32) drop-shadow(0 0 20px #35e94f4a);
+  }
+  60%,
+  100% {
+    filter: brightness(1);
+  }
+}
+@keyframes edition {
+  0%,
+  78% {
+    clip-path: polygon(0 0, 100% 0, 100% 70%, 30% 70%, 30% 100%, 0 100%);
+  }
+  88%,
+  100% {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 30% 100%, 30% 100%, 0 100%);
+  }
+}
+@keyframes glint {
+  0% {
+    opacity: 0;
+    background-position: 100% 0;
+  }
+  35%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    background-position: 0 0;
+  }
+}
+@keyframes charge {
+  0% {
+    opacity: 0;
+    scale: 0.1;
+  }
+  43% {
+    opacity: 0.8;
+    scale: 0.48;
+  }
+  54% {
+    opacity: 0.6;
+    scale: 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 1.35;
+  }
+}
+@keyframes beam {
+  0%,
+  100% {
+    opacity: 0;
+    scale: 0 1;
+  }
+  50% {
+    opacity: 1;
+    scale: 1 2;
+  }
+}
+@keyframes scatter {
+  0% {
+    opacity: 0.1;
+    scale: 0.78;
+  }
+  41% {
+    opacity: 0.45;
+    scale: 0.84;
+  }
+  54% {
+    opacity: 0.95;
+    scale: 1.12;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}

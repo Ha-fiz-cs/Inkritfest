@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./base.css";
+@import "./hero.css";
+@import "./sections.css";
+@import "./intro.css";
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+  *,
+  *:after,
+  *:before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.paused *,
+.paused *:before,
+.paused *:after {
+  animation-play-state: paused !important;
+}
+@media (forced-colors: active) {
+  h2,
+  .amount,
+  .doomsday span,
+  .countdown strong {
+    color: CanvasText;
+  }
+  .btn {
+    clip-path: none;
+    border: 1px solid ButtonText;
+  }
+}
